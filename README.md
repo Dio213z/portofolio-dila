@@ -5,3 +5,5 @@ Extract all files into one directory and open index.html. No installation, serve
 Three demos are newly created practice examples, not claims of prior work. Language, theme and tasks are saved locally where browser storage is supported.
 
 Email and TikTok handle were normalized from the submitted form; verify before publishing. TikTok design reference could not be opened, so the design is an original fairytale-inspired interpretation. Obtain consent before publishing personal photo, school details and contact information.
+
+Updated: added the two supplied SoloLearn HTML and CSS certificate images to the bilingual awards gallery. Existing awards and other content are unchanged.
